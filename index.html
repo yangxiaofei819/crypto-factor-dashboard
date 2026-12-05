@@ -637,6 +637,12 @@ ol.flow b{color:#e6edf3;font-weight:600}
         }
       });
       host.addEventListener('dblclick',reset);
+      /* 鼠标在窗口外松开时 mouseup 收不到，兜底清掉拖拽/框选状态 */
+      window.addEventListener('blur',function(){
+        if(brushing){brushing=false;host.classList.remove('brushing');
+          if(brushEl)brushEl.style.display='none';}
+        if(dragging){dragging=false;host.classList.remove('dragging');}
+      });
     }
 
     /* 图例开关：至少保留一条可见，否则纵轴无从计算 */
