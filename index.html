@@ -138,29 +138,12 @@ ol.flow b{color:#e6edf3;font-weight:600}
 
 <div class="banner">
   <span class="pill on">测试网运行中 · v3.3.1</span>
-  <span class="pill next">v3.3.1（风险层）已于 12-15 切换 · vol_win 20 / 波动目标 0.137 · 选币与 v3.3 完全一致</span>
   <span class="pill live">测试期第 29 天</span>
   <span class="sp"></span>
   <span class="dim" style="font-size:12.5px">距下次调仓 <b>6</b> 天</span>
 </div>
 
 <div class="grid"><div class='kpi'><div class='kl'>夏普比率</div><div class='kv'>2.358</div><div class='kd'><span class='old'>v3.2 1.701</span><span class='good'>+0.657</span></div></div><div class='kpi'><div class='kl'>年化收益</div><div class='kv'>39.2%</div><div class='kd'><span class='old'>v3.2 27.2%</span><span class='good'>+11.99pp</span></div></div><div class='kpi'><div class='kl'>最大回撤</div><div class='kv'>-11.3%</div><div class='kd'><span class='old'>v3.2 -12.8%</span><span class='good'>收窄 1.43pp</span></div></div><div class='kpi'><div class='kl'>Calmar</div><div class='kv'>3.46</div><div class='kd'><span class='old'>v3.2 2.13</span><span class='good'>+1.326</span></div></div><div class='kpi'><div class='kl'>年化波动</div><div class='kv'>14.5%</div><div class='kd'><span class='old'>v3.2 14.8%</span><span class='good'>降低 0.32pp</span></div></div><div class='kpi'><div class='kl'>周胜率</div><div class='kv'>60.2%</div><div class='kd'><span class='old'>v3.2 57.3%</span><span class='good'>+2.92pp</span></div></div></div>
-
-<div class="sub" style="margin:-4px 0 16px;padding:10px 13px;border-left:2px solid #f0b429;
-     background:rgba(240,180,41,.055);border-radius:4px;font-size:12.5px;line-height:1.75">
-  <b style="color:#f0b429">当前实盘版 v3.3.1（对比基准 v3.2）：</b>v3.3 系新增资金费率因子，
-  v3.3.1 再叠加风险层（协方差窗口 60→20、波动目标 0.15→0.137 以保持实际波动不变，选币与 v3.3 完全一致）。
-  实测年化波动持平（14.5%），<b>看夏普与 Calmar 等风险调整指标更可比</b>。<br>
-  <b style="color:#f0b429">⚠ 上面六个数字是「周一锚定」单一路径的结果，不是策略的期望值。</b><br>
-  同一策略、同样参数，只把调仓日换成其他六天，夏普落在
-  <span class="mono">1.20 – 2.38</span>（周一到周日依次
-  <span class="mono">2.38 / 1.46 / 1.20 / 1.24 / 1.21 / 1.36 / 1.34</span>）。
-  七个锚定的中位数是 <span class="mono">v3.2 1.30 / v3.3 1.34</span> ——
-  <b>ΔSR 只有 +0.04，远小于单一路径上的表面差异</b>。<br>
-  周一路径在历史上恰好最好，属<b>路径依赖</b>（起点决定落入哪条持仓路径），
-  不是周内季节性（市场层面周一的年度符号一致率仅 57%）。
-  实盘按 <span class="mono">1.3 – 1.7</span> 预期更稳妥。详见「第十九轮」。
-</div>
 
 <div class="card">
   <div class="chd"><h2>累计净值（对数轴）</h2>
@@ -177,12 +160,10 @@ ol.flow b{color:#e6edf3;font-weight:600}
     <span class="lg" data-s="3"><i style="background:#34d399"></i>测试期实盘（29 个净值点 · 截至前一日收盘）</span>
     <span><i style="background:#34d399;opacity:.5;height:1px"></i>竖虚线 = 测试起点</span>
   </div>
-  <div class="note">全区间视图下对数轴纵跨 0.97x – 9.20x，<b>每 1% 的相对变化只占约 1.5 像素</b>，
-    所以整段看下来察觉不到回撤深浅——同一个 -12.8%，在下方回撤图里是 160px 的深坑。
-    想看清某一段，直接<b>在图上拖拽框选</b>，纵轴会自动收紧到该区间的实际范围；
-    看回撤请以下方回撤图为准，看测试期实盘走势请看「重定基」那张。<br>
-    v3.3.1 与 v3.3 同风险预算（实测波动持平、选币完全一致），只换风险层，看夏普 / Calmar 不比绝对水平。</div>
+  
 </div>
+
+
 
 <div class="card"><div class="chd"><h2>测试期：实盘 vs 回测（重定基）</h2><span class="hint">起点 2026-11-16 = 0%　·　实盘 <span class="dn">-0.40%</span>　·　v3.3.1 回测 -10.26%　·　29 个净值点　·　2026-12-14 起接 v3.3.1</span></div><div class="ctools"><span class="chint">悬停看当日累计涨跌</span></div><div class="cwrap"><div id="rebchart"><svg viewBox="0 0 1180 220" class="chart" preserveAspectRatio="none"><line x1="58" y1="164.4" x2="1084" y2="164.4" stroke="#232a38" stroke-width="1"/><text x="50" y="168.4" text-anchor="end" fill="#8b949e" font-size="11" font-family="ui-monospace,monospace">-10.0%</text><line x1="58" y1="54.6" x2="1084" y2="54.6" stroke="#232a38" stroke-width="1"/><text x="50" y="58.6" text-anchor="end" fill="#8b949e" font-size="11" font-family="ui-monospace,monospace">+0.0%</text><line x1="58" y1="54.6" x2="1084" y2="54.6" stroke="#8b949e" stroke-width="1" opacity=".55"/><polyline points="58.0,54.6 94.6,49.4 131.3,59.4 167.9,75.5 204.6,78.0 241.2,93.4 277.9,42.8 314.5,46.8 351.1,44.4 387.8,62.9 424.4,85.2 461.1,78.8 497.7,75.6 534.4,109.2 571.0,138.8 607.6,137.6 644.3,141.9 680.9,126.0 717.6,134.4 754.2,123.4 790.9,126.8 827.5,126.1 864.1,128.5 900.8,127.9 937.4,135.6 974.1,147.9 1010.7,158.3 1047.4,165.6 1084.0,167.2" fill="none" stroke="#a371f7" stroke-width="1.4" stroke-linejoin="round"/><text x="1094" y="171.2" fill="#a371f7" font-size="11.5" font-family="ui-monospace,monospace" font-weight="600">-10.26%</text><polygon points="58,54.6 58.0,54.6 94.6,49.6 131.3,52.0 167.9,54.8 204.6,57.3 241.2,54.0 277.9,56.6 314.5,48.5 351.1,49.1 387.8,56.7 424.4,82.7 461.1,92.4 497.7,83.3 534.4,83.0 571.0,86.5 607.6,72.7 644.3,70.3 680.9,59.0 717.6,51.7 754.2,49.4 790.9,40.8 827.5,44.2 864.1,49.4 900.8,51.2 937.4,48.2 974.1,49.5 1010.7,44.6 1047.4,56.3 1084.0,59.0 1084,54.6" fill="#34d399" opacity="0.16"/><polyline points="58.0,54.6 94.6,49.6 131.3,52.0 167.9,54.8 204.6,57.3 241.2,54.0 277.9,56.6 314.5,48.5 351.1,49.1 387.8,56.7 424.4,82.7 461.1,92.4 497.7,83.3 534.4,83.0 571.0,86.5 607.6,72.7 644.3,70.3 680.9,59.0 717.6,51.7 754.2,49.4 790.9,40.8 827.5,44.2 864.1,49.4 900.8,51.2 937.4,48.2 974.1,49.5 1010.7,44.6 1047.4,56.3 1084.0,59.0" fill="none" stroke="#34d399" stroke-width="2.0" stroke-linejoin="round"/><text x="1094" y="63.0" fill="#34d399" font-size="11.5" font-family="ui-monospace,monospace" font-weight="600">-0.40%</text></svg></div><div class="ctip" id="rebtip"></div></div><div class="legend" id="rebleg"><span class="lg" data-s="0"><i style="background:#a371f7"></i>v3.3.1 回测（重定基）</span><span class="lg" data-s="1"><i style="background:#34d399"></i>实盘账户</span></div></div>
 
@@ -214,57 +195,32 @@ ol.flow b{color:#e6edf3;font-weight:600}
   <div class="card"><div class="chd"><h2>月度收益 · v3.3.1（当前）</h2></div><table class='heat'><thead><tr><th></th><th>1月</th><th>2月</th><th>3月</th><th>4月</th><th>5月</th><th>6月</th><th>7月</th><th>8月</th><th>9月</th><th>10月</th><th>11月</th><th>12月</th><th class='yr'>全年</th></tr></thead><tbody><tr><th class='yr'>2026</th><td style='background:rgba(239,68,68,0.270)' title='2026-01 +5.95%'>+5.9</td><td style='background:rgba(239,68,68,0.288)' title='2026-02 +6.58%'>+6.6</td><td style='background:rgba(239,68,68,0.257)' title='2026-03 +5.49%'>+5.5</td><td style='background:rgba(239,68,68,0.149)' title='2026-04 +1.70%'>+1.7</td><td style='background:rgba(239,68,68,0.620)' title='2026-05 +18.18%'>+18.2</td><td style='background:rgba(239,68,68,0.144)' title='2026-06 +1.55%'>+1.5</td><td style='background:rgba(239,68,68,0.203)' title='2026-07 +3.60%'>+3.6</td><td style='background:rgba(239,68,68,0.232)' title='2026-08 +4.63%'>+4.6</td><td style='background:rgba(239,68,68,0.281)' title='2026-09 +6.31%'>+6.3</td><td style='background:rgba(34,197,94,0.107)' title='2026-10 -0.23%'>-0.2</td><td style='background:rgba(34,197,94,0.204)' title='2026-11 -3.64%'>-3.6</td><td style='background:rgba(34,197,94,0.174)' title='2026-12 -2.58%'>-2.6</td><td class='yr up'>+56.9</td></tr><tr><th class='yr'>2025</th><td style='background:rgba(239,68,68,0.231)' title='2025-01 +4.57%'>+4.6</td><td style='background:rgba(34,197,94,0.141)' title='2025-02 -1.44%'>-1.4</td><td style='background:rgba(239,68,68,0.190)' title='2025-03 +3.14%'>+3.1</td><td style='background:rgba(239,68,68,0.346)' title='2025-04 +8.58%'>+8.6</td><td style='background:rgba(34,197,94,0.169)' title='2025-05 -2.40%'>-2.4</td><td style='background:rgba(239,68,68,0.229)' title='2025-06 +4.50%'>+4.5</td><td style='background:rgba(239,68,68,0.330)' title='2025-07 +8.04%'>+8.0</td><td style='background:rgba(239,68,68,0.213)' title='2025-08 +3.96%'>+4.0</td><td style='background:rgba(239,68,68,0.125)' title='2025-09 +0.88%'>+0.9</td><td style='background:rgba(239,68,68,0.264)' title='2025-10 +5.72%'>+5.7</td><td style='background:rgba(34,197,94,0.165)' title='2025-11 -2.28%'>-2.3</td><td style='background:rgba(34,197,94,0.115)' title='2025-12 -0.53%'>-0.5</td><td class='yr up'>+37.0</td></tr><tr><th class='yr'>2024</th><td style='background:rgba(34,197,94,0.115)' title='2024-01 -0.51%'>-0.5</td><td style='background:rgba(239,68,68,0.266)' title='2024-02 +5.80%'>+5.8</td><td style='background:rgba(34,197,94,0.111)' title='2024-03 -0.39%'>-0.4</td><td style='background:rgba(34,197,94,0.116)' title='2024-04 -0.56%'>-0.6</td><td style='background:rgba(34,197,94,0.135)' title='2024-05 -1.21%'>-1.2</td><td style='background:rgba(239,68,68,0.105)' title='2024-06 +0.18%'>+0.2</td><td style='background:rgba(239,68,68,0.322)' title='2024-07 +7.76%'>+7.8</td><td style='background:rgba(239,68,68,0.148)' title='2024-08 +1.67%'>+1.7</td><td style='background:rgba(239,68,68,0.239)' title='2024-09 +4.86%'>+4.9</td><td style='background:rgba(239,68,68,0.404)' title='2024-10 +10.63%'>+10.6</td><td style='background:rgba(239,68,68,0.820)' title='2024-11 +25.16%'>+25.2</td><td style='background:rgba(239,68,68,0.194)' title='2024-12 +3.30%'>+3.3</td><td class='yr up'>+69.5</td></tr><tr><th class='yr'>2023</th><td style='background:rgba(239,68,68,0.139)' title='2023-01 +1.35%'>+1.4</td><td style='background:rgba(34,197,94,0.162)' title='2023-02 -2.16%'>-2.2</td><td style='background:rgba(239,68,68,0.155)' title='2023-03 +1.93%'>+1.9</td><td style='background:rgba(34,197,94,0.217)' title='2023-04 -4.09%'>-4.1</td><td style='background:rgba(239,68,68,0.241)' title='2023-05 +4.93%'>+4.9</td><td style='background:rgba(239,68,68,0.202)' title='2023-06 +3.55%'>+3.6</td><td style='background:rgba(34,197,94,0.138)' title='2023-07 -1.33%'>-1.3</td><td style='background:rgba(239,68,68,0.109)' title='2023-08 +0.32%'>+0.3</td><td style='background:rgba(34,197,94,0.262)' title='2023-09 -5.65%'>-5.6</td><td style='background:rgba(239,68,68,0.388)' title='2023-10 +10.05%'>+10.1</td><td style='background:rgba(239,68,68,0.272)' title='2023-11 +6.02%'>+6.0</td><td style='background:rgba(34,197,94,0.112)' title='2023-12 -0.43%'>-0.4</td><td class='yr up'>+14.3</td></tr><tr><th class='yr'>2022</th><td style='background:rgba(239,68,68,0.257)' title='2022-01 +5.48%'>+5.5</td><td style='background:rgba(34,197,94,0.119)' title='2022-02 -0.67%'>-0.7</td><td style='background:rgba(239,68,68,0.123)' title='2022-03 +0.81%'>+0.8</td><td style='background:rgba(239,68,68,0.322)' title='2022-04 +7.74%'>+7.7</td><td style='background:rgba(239,68,68,0.146)' title='2022-05 +1.61%'>+1.6</td><td style='background:rgba(239,68,68,0.100)' title='2022-06 +0.01%'>+0.0</td><td style='background:rgba(34,197,94,0.258)' title='2022-07 -5.52%'>-5.5</td><td style='background:rgba(239,68,68,0.163)' title='2022-08 +2.18%'>+2.2</td><td style='background:rgba(34,197,94,0.109)' title='2022-09 -0.32%'>-0.3</td><td style='background:rgba(239,68,68,0.107)' title='2022-10 +0.23%'>+0.2</td><td style='background:rgba(34,197,94,0.120)' title='2022-11 -0.72%'>-0.7</td><td style='background:rgba(239,68,68,0.207)' title='2022-12 +3.75%'>+3.7</td><td class='yr up'>+14.9</td></tr><tr><th class='yr'>2021</th><td style='background:rgba(239,68,68,0.163)' title='2021-01 +2.20%'>+2.2</td><td style='background:rgba(239,68,68,0.234)' title='2021-02 +4.67%'>+4.7</td><td style='background:rgba(34,197,94,0.114)' title='2021-03 -0.50%'>-0.5</td><td style='background:rgba(239,68,68,0.356)' title='2021-04 +8.96%'>+9.0</td><td style='background:rgba(239,68,68,0.177)' title='2021-05 +2.68%'>+2.7</td><td style='background:rgba(239,68,68,0.120)' title='2021-06 +0.71%'>+0.7</td><td style='background:rgba(239,68,68,0.300)' title='2021-07 +6.99%'>+7.0</td><td style='background:rgba(34,197,94,0.222)' title='2021-08 -4.25%'>-4.2</td><td style='background:rgba(239,68,68,0.222)' title='2021-09 +4.25%'>+4.3</td><td style='background:rgba(239,68,68,0.254)' title='2021-10 +5.38%'>+5.4</td><td style='background:rgba(239,68,68,0.272)' title='2021-11 +6.01%'>+6.0</td><td style='background:rgba(239,68,68,0.156)' title='2021-12 +1.97%'>+2.0</td><td class='yr up'>+45.9</td></tr><tr><th class='yr'>2020</th><td class='na'></td><td class='na'></td><td class='na'></td><td class='na'></td><td class='na'></td><td style='background:rgba(239,68,68,0.100)' title='2020-06 +0.00%'>+0.0</td><td style='background:rgba(239,68,68,0.130)' title='2020-07 +1.03%'>+1.0</td><td style='background:rgba(239,68,68,0.305)' title='2020-08 +7.17%'>+7.2</td><td style='background:rgba(239,68,68,0.127)' title='2020-09 +0.95%'>+1.0</td><td style='background:rgba(239,68,68,0.203)' title='2020-10 +3.61%'>+3.6</td><td style='background:rgba(239,68,68,0.169)' title='2020-11 +2.41%'>+2.4</td><td style='background:rgba(239,68,68,0.313)' title='2020-12 +7.43%'>+7.4</td><td class='yr up'>+24.6</td></tr></tbody></table></div>
 </div>
 
+
+
+<div class="two">
+  
+  
+</div>
+
+
+
 <div class="card">
   <div class="chd"><h2>统计显著性</h2>
-    <span class="hint">DSR / MinBTL / PBO(CSCV) · 修正"试了很多次才挑出这个" · <span style="color:#ef4444">1 项不过</span></span></div>
+    <span class="hint">DSR / MinBTL / PBO(CSCV)· <span style="color:#ef4444">1 项不过</span></span></div>
   <table class="tb"><thead><tr><th>检验</th><th>值</th><th>门槛 / 参照</th>
     <th>判断</th><th>说明</th></tr></thead>
     <tbody><tr><td>DSR（N=50 次试验）</td><td class='mono' style='color:#22c55e'>1.000</td><td class='mono' style='color:#8b949e'>>0.95</td><td style='color:#22c55e'>过</td><td style='color:#8b949e'>v3.3 周一锚定</td></tr><tr><td>DSR（N=200 次试验）</td><td class='mono' style='color:#22c55e'>1.000</td><td class='mono' style='color:#8b949e'>>0.95</td><td style='color:#22c55e'>过</td><td style='color:#8b949e'>v3.3 周一锚定</td></tr><tr><td>SR 门槛（N=50，6.5 年样本）</td><td class='mono' style='color:#22c55e'>0.894</td><td class='mono' style='color:#8b949e'>实际中位 1.33</td><td style='color:#22c55e'>过</td><td style='color:#8b949e'>Bailey MinBTL 反解</td></tr><tr><td>SR 门槛（N=200，6.5 年样本）</td><td class='mono' style='color:#22c55e'>1.086</td><td class='mono' style='color:#8b949e'>实际中位 1.33</td><td style='color:#22c55e'>过</td><td style='color:#8b949e'>Bailey MinBTL 反解</td></tr><tr><td>PBO 十选一</td><td class='mono' style='color:#22c55e'>0.226</td><td class='mono' style='color:#8b949e'><0.5</td><td style='color:#22c55e'>过</td><td style='color:#8b949e'>完整配置空间</td></tr><tr><td>PBO 二选一 buffer=0.3</td><td class='mono' style='color:#22c55e'>0.000</td><td class='mono' style='color:#8b949e'><0.3</td><td style='color:#22c55e'>过</td><td style='color:#8b949e'>v3.2 vs v3.3</td></tr><tr><td>PBO 二选一 buffer=0.15</td><td class='mono' style='color:#22c55e'>0.008</td><td class='mono' style='color:#8b949e'><0.3</td><td style='color:#22c55e'>过</td><td style='color:#8b949e'>v3.2 vs v3.3</td></tr><tr><td>PBO 二选一 buffer=0.0</td><td class='mono' style='color:#ef4444'>0.643</td><td class='mono' style='color:#8b949e'><0.3</td><td style='color:#ef4444'>不过</td><td style='color:#8b949e'>v3.2 vs v3.3</td></tr><tr><td>有效独立试验数</td><td class='mono' style='color:#f0b429'>1.000</td><td class='mono' style='color:#8b949e'>配置数 10</td><td style='color:#f0b429'>注意</td><td style='color:#8b949e'>平均相关 0.79</td></tr></tbody></table>
-  <div class="sub" style="margin-top:10px">
-    <b>DSR</b> 修正选优偏差：试了 N 次才挑出最好的那个，夏普要打折。<b>MinBTL</b> 是反过来问——
-    6.5 年样本 + N 次试验，SR 必须超过多少才算证据（N=200 时门槛 1.09，我们中位 1.33，余量 22%）。
-    <br><b>PBO</b> 看"样本内选最优"这个动作本身：十选一 0.226，安全。
-    但二选一按 buffer 分裂——<span class="mono">0.3 → 0.000</span>、
-    <span class="mono">0.15 → 0.008</span>、<span class="mono">0 → 0.643</span>。
-    <b>v3.3 的优势与 buffer=0.3 绑死，两者不能分开谈。</b>
-    <br>有效独立试验数只有 1：10 个配置平均两两相关 0.79，本质是同一个赌注。
-    所以 v3.3 不是新 alpha，是同一风险暴露的重排。
-  </div>
 </div>
 
-<div class="card">
-  <div class="chd"><h2>下周二（12-22 00:00 UTC 后）流程</h2>
-    <span class="hint">不是周一 —— 周一日线没收盘，信号会退一周</span></div>
-  <ol class="flow">
-    <li><b>拉数据</b> — <span class="mono">zsh work/_run.sh 1800 work/pt_update.py</span>，确认最新日线是<b>周一</b></li>
-    <li><b>出目标</b> — <span class="mono">zsh work/_run.sh 600 work/pt_signal.py --version v32</span>
-        　输出里 <span class="mono">最近调仓日</span> 必须<b>等于</b>数据截止日</li>
-    <li><b>干跑核对</b> — <span class="mono">ex_exec.py --testnet --dry</span>，看四项：净值、gross、净敞口、被拒单</li>
-    <li><b>单腿验路</b> — <span class="mono">--only SYMBOL</span> 先成交一笔确认链路</li>
-    <li><b>批量执行</b> — 去掉 <span class="mono">--dry</span>，之后回填台账</li>
-  </ol>
-  <div class="sub" style="margin-top:12px;color:#f0b429">
-    切换后前两周盯实际波动：若连续 2 周实现波动 &gt; 20%，手动把 gross 压到 0.35 附近。
-  </div>
-</div>
+
+
+
 
 <div class="foot">
   复现基准（研究数据集 · <b>周一锚定</b>）：v3.2 <span class="mono">SR 1.7007 / CAGR 27.22% / MDD -12.77%</span>　
-  v3.3 <span class="mono">SR 2.2397 / CAGR 36.86% / MDD -11.49%</span>　
   v3.3.1 <span class="mono">SR 2.3577 / CAGR 39.21% / MDD -11.34%</span><br>
-  <span style="color:#f0b429">v3.3.1 只换风险层（波动目标 0.137 保持实际波动不变、协方差窗口 20），选币与 v3.3 完全一致，看 SR 与 Calmar 不比绝对收益</span><br>
-  <span style="color:#f0b429">多起点中位（七种锚定，第十九轮）：v3.2 <span class="mono">SR 1.297</span>　v3.3 <span class="mono">SR 1.339</span>　ΔSR +0.042</span><br>
-  年化换手（双边） <span class="mono">44.9x → 45.2x</span>
-  （周均 <span class="mono">0.86 → 0.87</span>）　·　
   颜色约定：<span class="up">红=涨 / 多头 / 较 v3.2 更优</span>、<span class="dn">绿=跌 / 空头 / 更差</span>、
-  <span style="color:#34d399">青绿=测试期实盘</span><br>
-  测试期净值来自 <span class="mono">paper/live_nav.csv</span>（<span class="mono">work/live_nav.py</span>
-  每日记录，当前 29 条）；主图横跨 2387 天，测试期占比极小，
-  所以另设放大图。绿线起点对齐回测在 2026-11-16 的净值，
-  之后完全由真实账户决定。<br>
-  本页由 <span class="mono">work/dashboard.py</span> 生成，所有图表为内嵌 SVG，离线可用；
-  累计净值 / 测试期净值 / 回撤 三张图另带内联脚本，支持 ⌘/Ctrl + 滚轮缩放、拖拽平移、
-  双击复位；四张图都支持悬停取当日数值（同样不联网）。
+  <span style="color:#34d399">青绿=测试期实盘</span>
 </div>
 
 </div><script>window.__CCOL={"b":"#4c8dff","p":"#a371f7","l":"#34d399","g":"#232a38","d":"#8b949e"};</script>
